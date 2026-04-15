@@ -1,0 +1,87 @@
+<html>
+   <body>
+      <li><a href="latihan2.html" target="konten">Latihan 1</a></li>
+      <html>
+         <head>
+            <title>Latihan Tabel</title>
+
+            <style>
+               .header {
+                  background-image: url("bg.jpg");
+                  background-size: cover;
+                  color: white;
+               }
+            </style>
+         </head>
+         <body>
+            <h3>Latihan Tabel</h3>
+
+            <!-- TABEL ROWSPAN -->
+            <table border="1" width="100%">
+               <caption>
+                  BIODATA SISWA (Rowspan)
+               </caption>
+
+               <tr class="header">
+                  <th>Nama</th>
+                  <th>Alamat</th>
+                  <th>Telepon</th>
+               </tr>
+
+               <tr>
+                  <td rowspan="3">Angga Kusuma</td>
+                  <td rowspan="3">Jl. Kamboja 2, Jakarta</td>
+                  <td align="center">021 - 55667788</td>
+               </tr>
+               <tr>
+                  <td align="center">08131445689</td>
+               </tr>
+               <tr>
+                  <td align="center">021 - 56788901</td>
+               </tr>
+
+               <tr>
+                  <td rowspan="3">Wicastuti Wiracwono</td>
+                  <td rowspan="3">Jl. Permata 5, Jakarta</td>
+                  <td align="center">021 - 76456982</td>
+               </tr>
+               <tr>
+                  <td align="center">08183457298</td>
+               </tr>
+               <tr>
+                  <td align="center">021 - 66543881</td>
+               </tr>
+            </table>
+
+            <br /><br />
+
+            <!-- TABEL COLSPAN -->
+            <table border="1" width="70%">
+               <caption>
+                  BIODATA SISWA (Colspan)
+               </caption>
+
+               <tr class="header">
+                  <th>Nama</th>
+                  <th>Alamat</th>
+                  <th colspan="3">Telepon</th>
+               </tr>
+
+               <tr>
+                  <td>yasin</td>
+                  <td>Jl. Rasamal 3, tangerang</td>
+                  <td align="center">021 - 5678910</td>
+                  <td align="center">0812285104</td>
+               </tr>
+
+               <tr>
+                  <td>Wasrul</td>
+                  <td>Jl. Permata 5, Jakarta</td>
+                  <td align="center">021 - 76456982</td>
+                  <td align="center">0844434698</td>
+               </tr>
+            </table>
+         </body>
+      </html>
+   </body>
+</html>
